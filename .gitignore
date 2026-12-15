@@ -1,0 +1,46 @@
+# Binaries & build outputs
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.out
+
+# Go test & coverage files
+*.test
+coverage.txt
+coverage.out
+coverage.html
+
+# Environment & secrets (NEVER commit real secrets)
+.env
+.env.*
+!.env.example
+!.env.production.example
+*.pem
+*.key
+*.crt
+*.p12
+
+# Logs & temporary files
+*.log
+/tmp/
+/temp/
+/logs/
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Load test results / local reports
+/loadtest/*.json
+/loadtest/*.csv
+/loadtest/results/

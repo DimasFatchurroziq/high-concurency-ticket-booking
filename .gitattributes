@@ -1,0 +1,33 @@
+# Normalize line endings across Windows/macOS/Linux
+* text=auto eol=lf
+
+# Go source files
+*.go text diff=golang
+go.mod text eol=lf
+go.sum text eol=lf
+
+# SQL, Lua, Config, and Scripts
+*.sql text eol=lf
+*.lua text eol=lf
+*.sh text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.js text eol=lf
+*.md text eol=lf
+Makefile text eol=lf
+Dockerfile* text eol=lf
+
+# Mark sqlc generated code in GitHub PR diffs
+internal/platform/database/sqlc/** linguist-generated=true
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.exe binary
+*.zip binary
+*.tar.gz binary

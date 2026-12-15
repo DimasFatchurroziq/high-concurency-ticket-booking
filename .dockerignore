@@ -1,0 +1,36 @@
+# Git & CI
+.git
+.gitignore
+.gitattributes
+.github
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+
+# Build artifacts & test files
+bin
+dist
+tmp
+temp
+logs
+*.exe
+*.test
+*.out
+coverage.*
+*_test.go
+
+# Docs & load testing
+ARCHITECTURE.md
+README.md
+loadtest
+
+# IDE & OS
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+
+# Docker files themselves
+deployments
